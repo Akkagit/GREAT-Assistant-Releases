@@ -1,6 +1,12 @@
 # GREAT Assistant Desktop 隐私政策
 
-发布者为 Yinglu Feng。本政策适用于 GREAT Assistant Desktop 1.5.0，更新于 2026 年 12 月 22 日。
+发布者为 Yinglu Feng。本政策适用于 GREAT Assistant Desktop 1.5.1，更新于 2026 年 12 月 22 日。
+
+## 软件更新
+
+官网安装版启动时及手动检查时，通过独立网络会话向 great-assistant.com 请求 Windows x64 正式版清单。选择更新后，软件向官网请求对应版本的安装包，并在安装前复核清单。网站可接收 IP 地址和请求文件名等网络信息。更新请求不带 GREAT 登录凭据，不上传设备标识、实验记录、文献或源码。
+
+提醒偏好和待安装文件保存在当前 Windows 用户的本机目录。选择打开官方发布页时，浏览器会访问 GitHub。微软商店版由 Microsoft Store 提供更新，不向官网请求更新清单或安装包。点击商店检查按钮会打开微软商店产品页。
 
 ## 账号与登录
 

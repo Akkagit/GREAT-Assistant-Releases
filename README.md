@@ -2,22 +2,23 @@
 
 GREAT Assistant Desktop 是面向 GNSS 数据处理的 Windows 桌面应用。你可以在本机运行 PPPFLT 实验，查看定位结果，结合文献、实验日志和源码分析问题。
 
-**[下载 Windows x64 安装包（v1.5.0）](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/download/v1.5.0/GREAT-Assistant-Setup-1.5.0-x64.exe)** · [SHA-256 校验文件](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/download/v1.5.0/SHA256SUMS.txt) · [版本说明](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/tag/v1.5.0) · [全部版本](https://github.com/Akkagit/GREAT-Assistant-Releases/releases) · [GREAT Assistant 网页版](https://great-assistant.com)
+**[下载 Windows x64 安装包（v1.5.1）](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/download/v1.5.1/GREAT-Assistant-Setup-1.5.1-x64.exe)** · [SHA-256 校验文件](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/download/v1.5.1/SHA256SUMS.txt) · [版本说明](https://github.com/Akkagit/GREAT-Assistant-Releases/releases/tag/v1.5.1) · [全部版本](https://github.com/Akkagit/GREAT-Assistant-Releases/releases) · [GREAT Assistant 网页版](https://great-assistant.com)
 
-## v1.5.0 更新
+## v1.5.1 更新
 
-- **登录与注册**　新用户可以在[官网](https://great-assistant.com/login)或桌面端选择「注册账号」，使用中国大陆手机号接收验证码。两端共用同一账号。已有账号继续用账号和密码登录，无需短信验证。
-- **对话引用**　在科研分析和文献问答中，悬停引用编号可预览来源，点击可在右侧查看该轮保存的片段。可切换来源、复制摘录，按 Esc 返回原来的布局。回复支持公式、表格和代码块。
-- **实验工作台**　从「实验对话」导入 XML 或描述参数变化，带入「新建实验」后逐项核对。可按测站和方案生成任务、导出单份或整批 XML，并从历史实验恢复配置。确认任务后再点击「开始解算」。
-- **运行环境**　可在 GREAT_PVT 和 GREAT_UPD 工程间切换，重新打开已有 VS2022 工程，复用已保存的路径。支持在独立目录试跑 GREAT-PVT 示例，查看解算日志和 FLT 结果。
-- **科研分析**　可调用已授权的 MCP 工具查询资料，选择摘录加入本轮对话。使用个人模型或外部服务前，请核对将要发送的内容及费用。
+- **启动检查**　普通安装版会在启动后自动检查新版。点击侧栏底部账号右侧的版本号，也可以随时手动检查。
+- **提醒方式**　发现新版时可查看更新内容，选择「立即更新」「稍后提醒」或「跳过此版本」。稍后提醒会静默 24 小时。跳过后仍可手动检查和安装。
+- **后台下载**　下载期间可以继续工作，进度显示在账号旁。安装前会核验发布清单签名和安装包摘要。解算或编译过程中不会退出安装，任务完成后仍需本人确认。
+- **微软商店版**　点击版本号可打开 Microsoft Store 产品页，自动更新遵循商店设置。
+
+**从 v1.5.0 或更早的普通版升级**　请先保存工作、退出软件，手动下载并覆盖安装一次。从 v1.5.1 起可以在应用内获取后续更新。微软商店用户请通过商店升级。
 
 个人 API 密钥由 Windows 加密保存在本机。测试连接和提问会访问所填的服务地址，可能产生费用。发送前请核对接收方和资料范围。云端模型、共享技能和外部检索取决于 GREAT 服务配置。开启外部检索时，请勿在检索词中包含敏感信息。
 
 ## 安装与使用
 
 1. 下载上方的 `.exe` 文件。GitHub 自动生成的两个 Source code 压缩包只包含本仓库的发布说明和隐私政策。
-2. 核对文件的 SHA-256 后运行安装向导。v1.5.0 尚未使用 Windows 代码签名证书，系统可能提示发布者未知。升级前请退出旧版并备份重要资料。
+2. 核对文件的 SHA-256 后运行安装向导。v1.5.1 尚未使用 Windows 代码签名证书，系统可能提示发布者未知。升级前请退出旧版并备份重要资料。
 3. 从开始菜单打开 **GREAT Assistant Desktop**，联网登录 GREAT 账号。
 4. 在「实验工作台 → 结果预览」按 **Ctrl+O** 打开已有的 FLT 文件。如需运行解算，在「实验工作台 → 运行环境」中配置 GREAT_PVT、XML 模板和所需数据。
 
@@ -28,7 +29,7 @@ GREAT Assistant Desktop 是面向 GNSS 数据处理的 Windows 桌面应用。�
 在安装包所在文件夹中打开 PowerShell，运行以下命令，将结果与同一版本的 `SHA256SUMS.txt` 逐位比对。如果不一致，请勿运行该文件。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\GREAT-Assistant-Setup-1.5.0-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\GREAT-Assistant-Setup-1.5.1-x64.exe
 ```
 
 ## 本机数据与问题反馈
